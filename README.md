@@ -6,7 +6,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/edizergin">LinkedIn</a> ·
-  <a href="https://medium.com/@edize">Medium</a> ·
   <a href="mailto:ediz25e@gmail.com">ediz25e@gmail.com</a>
 </p>
 
