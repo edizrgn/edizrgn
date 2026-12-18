@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/edizergin">LinkedIn</a> ·
-  <a href="mailto:ediz25e@gmail.com">ediz25e@gmail.com</a>
+  <a href="mailto:dev@edizergin.com">dev@edizergin.com</a>
 </p>
 
 ## Selected projects
