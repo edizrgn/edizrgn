@@ -1,21 +1,41 @@
-<h1 align="center">Hi 👋, I'm Ediz Ergin</h1>
-<h3 align="center">I'm a tech enthusiast who loves learning and building things. I'm currently on my journey to become a Full-Stack Developer. Always curious, always improving.</h3>
+<h1 align="center">Hi, I'm Ediz Ergin 👋</h1>
 
-- 📫 How to reach me **ediz25e@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/edizergin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ümit-ediz-ergin-45aa35322" height="30" width="40" /></a>
-<a href="https://medium.com/@edize" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@edize" height="30" width="40" /></a>
+<p align="center">
+  I build web apps and Windows utilities, mostly in PHP, TypeScript, and C#.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://linkedin.com/in/edizergin">LinkedIn</a> ·
+  <a href="https://medium.com/@edize">Medium</a> ·
+  <a href="mailto:ediz25e@gmail.com">ediz25e@gmail.com</a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=edizrgn&show_icons=true&locale=en&layout=compact" alt="edizrgn" /></p>
+## Selected projects
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=edizrgn&show_icons=true&locale=en" alt="edizrgn" /></p>
+### [Not Bul](https://github.com/edizrgn/NotBul)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=edizrgn&" alt="edizrgn" /></p>
+Students can share lecture notes and search by university, department, and course. Search and filters work even with JavaScript turned off.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=edizrgn&label=Profile%20views&color=0e75b6&style=flat" alt="edizrgn" /> </p>
+`PHP` `MariaDB` `JavaScript` `Bootstrap` · [Browse notes ↗](https://notbul.site/)
+
+### [Lenovo Battery Tray](https://github.com/edizrgn/LenovoBatteryTrayApp)
+
+I wanted to switch charging modes without opening Lenovo Vantage. This unofficial utility puts the controls in the Windows system tray on supported Lenovo laptops.
+
+`C#` `.NET Framework 4.8` `WinForms` · [Latest release ↗](https://github.com/edizrgn/LenovoBatteryTrayApp/releases/latest)
+
+### [StokTakip](https://github.com/edizrgn/stoktakip)
+
+StokTakip uses a webcam as a barcode scanner. A scan opens the stock record for a known product or a registration form for a new one. Shops can also track sales and export reports to Excel.
+
+`C#` `.NET 10` `WinForms` `MySQL` `ZXing.Net` `ClosedXML`
+
+## Languages & tools
+
+| Area | Technologies |
+| --- | --- |
+| Languages | C#, PHP, TypeScript, JavaScript, Python, Java, C, SQL |
+| Frontend | HTML, CSS, React, Next.js, Astro, Tailwind CSS, Bootstrap |
+| Backend & data | FastAPI, SQLAlchemy, PDO, MySQL, MariaDB |
+| Desktop | .NET, Windows Forms, JavaFX |
+| Tools & infrastructure | Git, GitHub Actions, Linux, Docker, Nginx |
